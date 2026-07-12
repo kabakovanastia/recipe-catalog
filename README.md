@@ -33,7 +33,7 @@
 
 ### 1. Клонирование репозитория
 ```bash
-git clone [https://github.com/ВАШ_ЛОГИН/recipe-catalog.git](https://github.com/ВАШ_ЛОГИН/recipe-catalog.git)
+git clone https://github.com/kabakovanastia/recipe-catalog.git
 cd recipe-catalog
 ```
 
